@@ -44,7 +44,8 @@ Without matlab: https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibrati
 
 ## OpenCV - Python package for image processing
 
-OpencCV is an image processing package for python.
+OpencCV is an image processing package for python. In order to bridge between openCV and ROS we need to install the package [CvBridge](http://wiki.ros.org/cv_bridge).
+
 
 Official site: https://opencv.org/ 
 
