@@ -17,4 +17,6 @@ As part of the init_node() call, you will pass in the default name of your node.
 http://wiki.ros.org/rospy/Overview/Initialization%20and%20Shutdown
 
 #### Gazebo messages documentation: 
-http://docs.ros.org/kinetic/api/gazebo_msgs/html/index-msg.html #delete service is not working
+http://docs.ros.org/kinetic/api/gazebo_msgs/html/index-msg.html 
+
+We found that [delete model](http://docs.ros.org/kinetic/api/gazebo_msgs/html/srv/DeleteModel.html) is not working. 
