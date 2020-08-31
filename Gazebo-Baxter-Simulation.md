@@ -9,7 +9,7 @@ Using roslaunch to launch a world: http://gazebosim.org/tutorials?tut=ros_roslau
 In order to save a `.world` file use `File->Save World As`, save it as `<name>.world`. 
 To open it, use the command: `$ gazebo <name>.world` 
 
-_urdf vs sdf:_
+**urdf vs sdf:**
 
 Gazebo can run only sdf models. In order to convert urdf to sdf use the command: 
 
