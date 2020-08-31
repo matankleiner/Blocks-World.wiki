@@ -48,7 +48,8 @@ OpencCV is an image processing package for python.
 
 Official site: https://opencv.org/ 
 
-Presenting images using cv2 format: https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html 
+Presenting images using cv2 format:
+ https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html 
 
 About OpenCV for ROS: http://wiki.ros.org/opencv3
 
