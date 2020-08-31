@@ -1,0 +1,45 @@
+## Baxter cameras
+
+RGB cameras: https://github.com/RethinkRobotics/sdk-docs/wiki/Using-the-Cameras 
+
+Camera calibration (needed only if you use real Baxter robot and not just a simulation):
+
+Wit matlab: http://www.vision.caltech.edu/bouguetj/calib_doc/
+
+Without matlab: https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html 
+
+In order to take a picture, first you close all the cameras: (this step is not mandatory)
+
+`$ rosrun baxter_tools camera_control.py -c left_hand_camera`
+
+`$ rosrun baxtecdr_tools camera_control.py -c right_hand_camera`
+
+`$ rosrun baxter_tools camera_control.py -c head_camera`
+
+then, open the wanted camera (head, or left\right hand): 
+
+`$ rosrun baxter_tools camera_control.py -o left_hand_camera -r 1280x800`
+
+take a picture:
+
+`$ rosrun image_view image_view image:=/cameras/<camera>/image`
+
+the wanted camera stream will be displayed using the [image_view tool.](http://wiki.ros.org/image_view)
+
+## OpenCV - Python library for image processing
+
+Official site: https://opencv.org/ 
+
+Package summary: http://wiki.ros.org/opencv3
+
+Git: https://github.com/ros-perception/vision_opencv/tree/kinetic
+
+ROS tutorial: http://wiki.ros.org/cv_bridge/Tutorials/ConvertingBetweenROSImagesAndOpenCVImagesPython 
+
+Baxter and openCV: 
+
+https://web.ics.purdue.edu/~rvoyles/Classes/ROSprogramming/Using_Baxter_Cameras.pdf 
+
+Mask function: https://docs.opencv.org/2.4/modules/core/doc/old_basic_structures.html 
+
+Presenting images using cv2 format: https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html 
