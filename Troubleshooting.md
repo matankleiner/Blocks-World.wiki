@@ -13,7 +13,7 @@ AppStream cache update failed._
 `$ sudo touch /var/cache/app-info/xapian/default`
 
 ***
-`$rosrun <package> <node>` 
+`$ rosrun <package> <node>` 
 
 **Error:** 
 
