@@ -19,7 +19,7 @@ Gazebo can run only sdf models. In order to convert urdf to sdf use the command:
 
 http://gazebosim.org/tutorials?cat=tools_utilities&tut=logging_playback
 
-in order to replay a log file:
+In order to replay a log file:
 
 * open a terminal and enter `$ roscore`
 
