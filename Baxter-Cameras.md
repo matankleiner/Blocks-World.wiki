@@ -1,12 +1,10 @@
 ## Baxter cameras
 
-RGB cameras: https://github.com/RethinkRobotics/sdk-docs/wiki/Using-the-Cameras 
+Baxter have three different RGB cameras, head camera, left hand camera and right hand camera. 
 
-Camera calibration (needed only if you use real Baxter robot and not just a simulation):
+Using the cameras: https://github.com/RethinkRobotics/sdk-docs/wiki/Using-the-Cameras 
 
-Wit matlab: http://www.vision.caltech.edu/bouguetj/calib_doc/
-
-Without matlab: https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html 
+#### Take a picture:
 
 In order to take a picture, first you close all the cameras: (this step is not mandatory)
 
@@ -26,7 +24,26 @@ take a picture:
 
 the wanted camera stream will be displayed using the [image_view tool.](http://wiki.ros.org/image_view)
 
-## OpenCV - Python library for image processing
+#### Some more explanation, including a python example: https://web.ics.purdue.edu/~rvoyles/Classes/ROSprogramming/Using_Baxter_Cameras.pdf 
+
+#### Useful links to rethink robotics website: 
+
+Camera Control: https://sdk.rethinkrobotics.com/wiki/Camera_Control_Tool
+
+Image View: https://sdk.rethinkrobotics.com/wiki/Image_view
+
+Display: https://sdk.rethinkrobotics.com/wiki/Display_Image_Example
+
+#### Camera calibration (needed only if you use real Baxter robot and not just a simulation):
+
+Wit matlab: http://www.vision.caltech.edu/bouguetj/calib_doc/
+
+Without matlab: https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html 
+
+
+## OpenCV - Python package for image processing
+
+OpencCV is an image processing package for python.
 
 Official site: https://opencv.org/ 
 
@@ -37,8 +54,6 @@ Git: https://github.com/ros-perception/vision_opencv/tree/kinetic
 ROS tutorial: http://wiki.ros.org/cv_bridge/Tutorials/ConvertingBetweenROSImagesAndOpenCVImagesPython 
 
 Baxter and openCV: 
-
-https://web.ics.purdue.edu/~rvoyles/Classes/ROSprogramming/Using_Baxter_Cameras.pdf 
 
 Mask function: https://docs.opencv.org/2.4/modules/core/doc/old_basic_structures.html 
 
