@@ -1,17 +1,20 @@
-rospy: http://wiki.ros.org/rospy
+In this project we decided to work with python and therefor with rospy: 
 
-rospy tutorials: http://wiki.ros.org/rospy_tutorials
+rospy package summary: http://wiki.ros.org/rospy
 
-rospy overview: http://wiki.ros.org/rospy/Overview
+Overview: http://wiki.ros.org/rospy/Overview
 
-style guide: http://wiki.ros.org/PyStyleGuide 
+Tutorials: http://wiki.ros.org/rospy_tutorials
 
-** rospy functions: **
+Style guide: http://wiki.ros.org/PyStyleGuide 
 
-`rospy.init_node('my_node_name', anonymous=True)`
+#### initialization: 
+ 
+`rospy.init_node('my_node_name', anonymous=True)` 
 
 As part of the init_node() call, you will pass in the default name of your node. When you run your code, this is the name that your node will appear as online unless it's overridden by remapping arguments. Names have important properties in ROS. Most importantly, they must be unique.
 
-_initialization and shutdown:_ http://wiki.ros.org/rospy/Overview/Initialization%20and%20Shutdown
+http://wiki.ros.org/rospy/Overview/Initialization%20and%20Shutdown
 
-_gazebo msgs documentation:_ http://docs.ros.org/kinetic/api/gazebo_msgs/html/index-msg.html #delete service is not working
+#### Gazebo messages documentation: 
+http://docs.ros.org/kinetic/api/gazebo_msgs/html/index-msg.html #delete service is not working
