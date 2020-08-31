@@ -39,14 +39,14 @@ Documentation https://wiki.ros.org/roslaunch/XML#Tag_Reference
 
 ## Create ROS node for python
 
-* create a new package in `~/catkin_ws/src` with the needed dependencies.
-> _for example:_ `catkin_create_pkg <pkg name> <depenecies 1> <depenecies 2> ... <depenecies k>`
+* create a new package in `$ ~/catkin_ws/src` with the needed dependencies.
+> _for example:_ `$ catkin_create_pkg <pkg name> <depenecies 1> <depenecies 2> ... <depenecies k>`
 
 * in the package *src* directory put your node (python executable file).
 
-* make the file executable (`chmod +x <file name>`).
+* make the file executable (`$ chmod +x <file name>`).
 
-* go back to `~/catkin_ws` and run `catkin_make` to build your package.
+* go back to `$ ~/catkin_ws` and run `catkin_make` to build your package.
 
 * now you can run your node with the command `$ rosrun <package_name> <node_name>`
 
