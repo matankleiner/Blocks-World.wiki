@@ -1,14 +1,12 @@
 MoveIt is the main tool available to make movements planning for robots, including Baxter. 
 
-http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/getting_started/getting_started.html
-
-https://moveit.ros.org/documentation/plugins/
-
 ## Install
 
 First install this: `$git clone https://github.com/RethinkRobotics/baxter_common.git`
 
 Then, install moveit package: `$ git clone https://github.com/ros-planning/moveit_robots.git`
+
+Getting started tutorial: http://docs.ros.org/kinetic/api/moveit_tutorials/html/doc/getting_started/getting_started.html
 
 ## Run MoveIt:
 
@@ -40,3 +38,7 @@ moveit_python.planning_scene_interface.PlanningSceneInterface Class Reference -
 http://docs.ros.org/jade/api/moveit_python/html/classmoveit__python_1_1planning__scene__interface_1_1PlanningSceneInterface.html
 
 std_msgs Msg/Srv Documentation -http://docs.ros.org/melodic/api/std_msgs/html/index-msg.htm
+
+## Plugins: 
+
+Plugins interface: https://moveit.ros.org/documentation/plugins/
