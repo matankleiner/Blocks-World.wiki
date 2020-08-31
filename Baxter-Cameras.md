@@ -24,7 +24,8 @@ take a picture:
 
 the wanted camera stream will be displayed using the [image_view tool.](http://wiki.ros.org/image_view)
 
-#### Some more explanation, including a python example: https://web.ics.purdue.edu/~rvoyles/Classes/ROSprogramming/Using_Baxter_Cameras.pdf 
+#### Some more explanation, including a python example:
+https://web.ics.purdue.edu/~rvoyles/Classes/ROSprogramming/Using_Baxter_Cameras.pdf 
 
 #### Useful links to rethink robotics website: 
 
@@ -47,14 +48,10 @@ OpencCV is an image processing package for python.
 
 Official site: https://opencv.org/ 
 
-Package summary: http://wiki.ros.org/opencv3
-
-Git: https://github.com/ros-perception/vision_opencv/tree/kinetic
-
-ROS tutorial: http://wiki.ros.org/cv_bridge/Tutorials/ConvertingBetweenROSImagesAndOpenCVImagesPython 
-
-Baxter and openCV: 
-
-Mask function: https://docs.opencv.org/2.4/modules/core/doc/old_basic_structures.html 
-
 Presenting images using cv2 format: https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html 
+
+About OpenCV for ROS: http://wiki.ros.org/opencv3
+
+A ROS tutorial about converting an OpenCV image to ROS image and vice versa:
+  http://wiki.ros.org/cv_bridge/Tutorials/ConvertingBetweenROSImagesAndOpenCVImagesPython 
+
