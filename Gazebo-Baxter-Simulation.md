@@ -4,9 +4,10 @@ Create your world with gazebo: https://www.generationrobots.com/blog/en/robotic-
 
 Edit your world using the GUI: http://gazebosim.org/tutorials?tut=build_world&cat=build_world 
 
-Ros launch and create your world tutorial: http://gazebosim.org/tutorials?tut=ros_roslaunch 
+Using roslaunch to launch a world: http://gazebosim.org/tutorials?tut=ros_roslaunch 
 
-In order to save a `.world` file use `File->Save World As` and than save it as `<name>.world` to open it, use the command: `$ gazebo <name>.world` 
+In order to save a `.world` file use `File->Save World As`, save it as `<name>.world`. 
+To open it, use the command: `$ gazebo <name>.world` 
 
 _urdf vs sdf:_
 
