@@ -1,3 +1,5 @@
+Gazebo is a 3D dynamic simulator with the ability to accurately and efficiently simulate robots in complex environments.
+
 ## Working with Gazebo 
 
 Create your world with gazebo: https://www.generationrobots.com/blog/en/robotic-simulation-scenarios-with-gazebo-and-ros/#create%20a%20Gazebo%20world
