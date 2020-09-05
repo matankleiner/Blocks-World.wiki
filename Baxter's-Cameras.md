@@ -1,4 +1,4 @@
-## Baxter cameras
+## Baxter's cameras
 
 Baxter have three different RGB cameras, head camera, left hand camera and right hand camera. 
 
