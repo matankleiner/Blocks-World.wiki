@@ -37,7 +37,7 @@ moveit_commander.move_group.MoveGroupCommander Class Reference - http://docs.ros
 moveit_python.planning_scene_interface.PlanningSceneInterface Class Reference -
 http://docs.ros.org/jade/api/moveit_python/html/classmoveit__python_1_1planning__scene__interface_1_1PlanningSceneInterface.html
 
-std_msgs Msg/Srv Documentation -http://docs.ros.org/melodic/api/std_msgs/html/index-msg.htm
+std_msgs Msg/Srv Documentation - http://docs.ros.org/melodic/api/std_msgs/html/index-msg.htm
 
 ## Plugins: 
 
